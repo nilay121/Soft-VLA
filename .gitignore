@@ -88,3 +88,6 @@ README*
 .DS_Store
 .idea/
 .vscode/
+
+# Project page media (GitHub Pages)
+!docs/static/**
