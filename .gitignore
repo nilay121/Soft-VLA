@@ -89,5 +89,3 @@ README*
 .idea/
 .vscode/
 
-# Project page media (GitHub Pages)
-!docs/static/**
